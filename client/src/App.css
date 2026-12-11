@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --nova-primary: #2563eb;
+  --nova-primary-hover: #1d4ed8;
+  --nova-bg: #f8fafc;
+}
+
+body {
+  background-color: var(--nova-bg);
+  color: #1f2937;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
